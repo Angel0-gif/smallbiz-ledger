@@ -1,0 +1,42 @@
+/* Main background with a lighter overlay to make black text pop */
+ion-content {
+  --background: linear-gradient(rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.7)), 
+                url('https://images.unsplash.com/photo-1542838132-92c53300491e?q=80&w=1000') 
+                no-repeat center center / cover;
+}
+
+/* Force all text to Black */
+h2, h3, p, ion-label, ion-input, ion-title {
+  color: #000000 !important;
+}
+
+/* Header Styling */
+ion-toolbar {
+  --background: #f8f9fa; /* Light gray header to keep text readable */
+  --color: #000000;
+}
+
+/* Item Styling */
+ion-item {
+  --background: rgba(255, 255, 255, 0.4);
+  --border-color: #000000;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+
+/* Input text color */
+ion-input {
+  --color: #000000;
+  font-weight: 500;
+}
+
+/* Button Adjustments */
+ion-button {
+  --color: #ffffff; /* Keeping button text white for contrast against dark buttons */
+  margin-top: 10px;
+}
+
+.outline-btn {
+  --color: #000000; /* Except for outline buttons, which should be black */
+  --border-color: #000000;
+}
